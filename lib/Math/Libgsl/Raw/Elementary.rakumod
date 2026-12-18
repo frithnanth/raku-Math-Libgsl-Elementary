@@ -3,17 +3,10 @@ use v6;
 unit module Math::Libgsl::Raw::Elementary:ver<0.0.4>:auth<zef:FRITH>;
 
 use NativeCall;
+use Math::Libgsl::Constants;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out)
-    .out
-    .slurp(:close)
-    .split("\n")
-    .grep(/^ \s+ libgsl\.so\. \d+ /)
-    .sort
-    .head
-    .comb(/\S+/)
-    .head;
+  $DYLIB-LOC
 }
 
 # Test functions
