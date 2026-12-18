@@ -6,6 +6,7 @@
   "build-depends": [
   ],
   "depends": [
+	"Math::Libgsl::Constants:ver<0.0.14+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - elementary functions.",
   "license": "Artistic-2.0",
@@ -24,5 +25,5 @@
   ],
   "test-depends": [
   ],
-  "version": "0.0.4"
+  "version": "0.0.5"
 }
